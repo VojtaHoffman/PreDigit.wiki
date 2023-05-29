@@ -4,6 +4,19 @@ This guide is intended for developers who want to contribute to the PreDigit pro
 ## Project Structure
 The PreDigit project has the following file structure:
 
+    `├── index.html  
+     ├── style.css  
+     ├── digit-recognition.js  
+     ├── LICENSE  
+     ├── README.md  
+     ├── CONTRIBUTING.md   
+     ├── CODE_OF_CONDUCT.md  
+     └── models/  
+        ├── model.json  
+        ├── group1-shard1of1.bin   
+        └── metadata.json`  
+
+
 * index.html: The main HTML file for the web application.
 * style.css: The main CSS file for the web application.
 * digit-recognition.js: The main JavaScript file for the web application.
