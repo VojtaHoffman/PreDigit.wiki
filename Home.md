@@ -5,15 +5,15 @@ Welcome to the PreDigit wiki! PreDigit is a web application that allows users to
 To get started with PreDigit, simply clone the repository to your local machine and open the index.html file in a web browser. The application should work on most modern browsers, including Chrome, Firefox, and Safari.
 
 ## Documentation
-* [Installation Guide](vscode-file://vscode-app/Applications/Visual%20Studio%20Code%20-%20Insiders.app/Contents/Resources/app/out/vs/code/electron-sandbox/workbench/workbench.html)
-* [User Guide](vscode-file://vscode-app/Applications/Visual%20Studio%20Code%20-%20Insiders.app/Contents/Resources/app/out/vs/code/electron-sandbox/workbench/workbench.html)
-* [Developer Guide](vscode-file://vscode-app/Applications/Visual%20Studio%20Code%20-%20Insiders.app/Contents/Resources/app/out/vs/code/electron-sandbox/workbench/workbench.html)
+* [Developer Guide](https://github.com/VojtaHoffman/PreDigit/wiki/Developer-Guide)
+* [Installation Guide](https://github.com/VojtaHoffman/PreDigit/wiki/Installation-Guide)
+* [User Guide](https://github.com/VojtaHoffman/PreDigit/wiki/User-Guide)
 
 ## Contributing
-We welcome contributions to the PreDigit project! If you would like to contribute, please read our [Contributing Guidelines](vscode-file://vscode-app/Applications/Visual%20Studio%20Code%20-%20Insiders.app/Contents/Resources/app/out/vs/code/electron-sandbox/workbench/workbench.html) and [Code of Conduct](vscode-file://vscode-app/Applications/Visual%20Studio%20Code%20-%20Insiders.app/Contents/Resources/app/out/vs/code/electron-sandbox/workbench/workbench.html) before getting started.
+We welcome contributions to the PreDigit project! If you would like to contribute, please read our [Contributing Guidelines](CONTRIBUTING) and [Code of Conduct](CODE_OF_CONDUCT) before getting started.
 
 ## License
-PreDigit is licensed under the MIT License. See the [LICENSE](vscode-file://vscode-app/Applications/Visual%20Studio%20Code%20-%20Insiders.app/Contents/Resources/app/out/vs/code/electron-sandbox/workbench/workbench.html) file for more information.
+PreDigit is licensed under the MIT License. See the [LICENSE](LICENSE) file for more information.
 
 ## Acknowledgments
 PreDigit was created by Vojtěch Hoffman. The AI model was trained using the MNIST dataset. The bar chart was created using Chart.js. The web application was built using HTML, CSS, JavaScript, and the Bootstrap framework. Special thanks to the developers of the third-party libraries and frameworks used in the project.
