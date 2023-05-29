@@ -4,7 +4,8 @@ This guide is intended for developers who want to contribute to the PreDigit pro
 ## Project Structure
 The PreDigit project has the following file structure:
 
-    `├── index.html  
+    `PreDigit/
+     ├── index.html  
      ├── style.css  
      ├── digit-recognition.js  
      ├── LICENSE  
