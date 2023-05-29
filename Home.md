@@ -10,10 +10,10 @@ To get started with PreDigit, simply clone the repository to your local machine 
 * [User Guide](https://github.com/VojtaHoffman/PreDigit/wiki/User-Guide)
 
 ## Contributing
-We welcome contributions to the PreDigit project! If you would like to contribute, please read our [Contributing Guidelines](CONTRIBUTING) and [Code of Conduct](CODE_OF_CONDUCT) before getting started.
+We welcome contributions to the PreDigit project! If you would like to contribute, please read our [Contributing Guidelines](https://github.com/VojtaHoffman/PreDigit/blob/main/CONTRIBUTING) and [Code of Conduct](https://github.com/VojtaHoffman/PreDigit/blob/main/CODE_OF_CONDUCT.md) before getting started.
 
 ## License
-PreDigit is licensed under the MIT License. See the [LICENSE](LICENSE) file for more information.
+PreDigit is licensed under the MIT License. See the [LICENSE](https://github.com/VojtaHoffman/PreDigit/blob/main/LICENSE) file for more information.
 
 ## Acknowledgments
 PreDigit was created by Vojtěch Hoffman. The AI model was trained using the MNIST dataset. The bar chart was created using Chart.js. The web application was built using HTML, CSS, JavaScript, and the Bootstrap framework. Special thanks to the developers of the third-party libraries and frameworks used in the project.
