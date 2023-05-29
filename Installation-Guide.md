@@ -16,10 +16,10 @@ PreDigit requires the following dependencies:
 If you prefer to use local copies of these dependencies, you can download them from their respective websites and include them in your project manually.
 
 ## Troubleshooting
-If you encounter any issues while installing or running PreDigit, please refer to the [GitHub Issues](vscode-file://vscode-app/Applications/Visual%20Studio%20Code%20-%20Insiders.app/Contents/Resources/app/out/vs/code/electron-sandbox/workbench/workbench.html) page for known issues and possible solutions. If you cannot find a solution to your problem, please open a new issue and provide as much detail as possible about the issue you are experiencing.
+If you encounter any issues while developing for PreDigit, please refer to the [GitHub Issues](https://github.com/VojtaHoffman/PreDigit/issues) page for known issues and possible solutions. If you cannot find a solution to your problem, please open a new issue and provide as much detail as possible about the issue you are experiencing.
 
 ## Contributing
-We welcome contributions to the PreDigit project! If you would like to contribute, please read our [Contributing Guidelines](vscode-file://vscode-app/Applications/Visual%20Studio%20Code%20-%20Insiders.app/Contents/Resources/app/out/vs/code/electron-sandbox/workbench/workbench.html) and [Code of Conduct](vscode-file://vscode-app/Applications/Visual%20Studio%20Code%20-%20Insiders.app/Contents/Resources/app/out/vs/code/electron-sandbox/workbench/workbench.html) before getting started.
+We welcome contributions to the PreDigit project! If you would like to contribute, please read our [Contributing Guidelines](https://github.com/VojtaHoffman/PreDigit/blob/main/CONTRIBUTING) and [Code of Conduct](https://github.com/VojtaHoffman/PreDigit/blob/main/CODE_OF_CONDUCT.md) before getting started.
 
 ### License
-PreDigit is licensed under the MIT License. See the [LICENSE](vscode-file://vscode-app/Applications/Visual%20Studio%20Code%20-%20Insiders.app/Contents/Resources/app/out/vs/code/electron-sandbox/workbench/workbench.html) file for more information.
+PreDigit is licensed under the MIT License. See the [LICENSE](https://github.com/VojtaHoffman/PreDigit/blob/main/LICENSE) file for more information.
